@@ -26,12 +26,28 @@ export const dimensionTableGroups = [
         sections: [{
           id: "deck-plate",
           title: "복공판",
-          headers: [[
-            { label: "길이 (mm)", colSpan: 1 },
-            { label: "폭 (mm)", colSpan: 1 },
-            { label: "높이 (mm)", colSpan: 1 },
-          ]],
-          rows: [["1990", "750", "200"]],
+          headers: [
+            [
+              { label: "구분", colSpan: 1, rowSpan: 2 },
+              { label: "치수 (mm)", colSpan: 3 },
+              { label: "개당중량 (kg)", colSpan: 1, rowSpan: 2 },
+              { label: "단면적 (cm²)", colSpan: 1, rowSpan: 2 },
+              { label: "단면2차모멘트 (cm⁴)", colSpan: 1, rowSpan: 2 },
+              { label: "단면계수 (cm³)", colSpan: 1, rowSpan: 2 },
+            ],
+            [
+              { label: "가로(W)", colSpan: 1 },
+              { label: "세로(L)", colSpan: 1 },
+              { label: "높이(H)", colSpan: 1 },
+            ],
+          ],
+          rows: [
+            ["일반복공판(기본형)", "750", "1,990", "200", "280", "138.06", "6,413", "443"],
+            ["일반복공판(고강도)", "750", "1,990", "200", "300", "138.06", "6,413", "443"],
+            ["무늬H빔복공판(기본형)", "985", "1,990", "200", "360", "210.00", "14,820", "1,560"],
+            ["무늬H빔복공판(전면보강형)", "1,000", "1,990", "200", "380", "210.00", "14,820", "1,560"],
+            ["SL-H형복공판(기본형)", "1,000", "1,990", "200", "310", "170.79", "11,758", "892.76"],
+          ],
         }],
       },
       {

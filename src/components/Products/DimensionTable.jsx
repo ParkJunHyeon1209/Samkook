@@ -127,7 +127,12 @@ export default function DimensionTable({ section }) {
             {section.headers.map((row, rowIndex) => (
               <tr key={rowIndex}>
                 {row.map((cell, index) => (
-                  <th key={index} colSpan={cell.colSpan} scope={cell.colSpan > 1 ? "colgroup" : "col"}>
+                  <th
+                    key={index}
+                    colSpan={cell.colSpan}
+                    rowSpan={cell.rowSpan}
+                    scope={cell.colSpan > 1 ? "colgroup" : "col"}
+                  >
                     {cell.label}
                   </th>
                 ))}
