@@ -82,6 +82,14 @@ const DimensionDataTable = styled("table", { target: "dimension-data-table" })`
     background: #fafbfd;
   }
 
+  #deck-plate & {
+    table-layout: auto;
+
+    & th {
+      white-space: nowrap;
+    }
+  }
+
   @media (max-width: 680px) {
     min-width: 640px;
 

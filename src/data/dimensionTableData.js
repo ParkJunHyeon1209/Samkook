@@ -7,8 +7,9 @@ export const dimensionTableData = {
       headers: [
         [
           {
-            label: "공칭치수 (mm)",
+            label: "공칭치수 H × B (mm)",
             colSpan: 1,
+            rowSpan: 2,
           },
           {
             label: "표준단면치수 (mm)",
@@ -17,10 +18,12 @@ export const dimensionTableData = {
           {
             label: "단위중량 (kg/m)",
             colSpan: 1,
+            rowSpan: 2,
           },
           {
             label: "단면적 (cm²)",
             colSpan: 1,
+            rowSpan: 2,
           },
           {
             label: "단면계수 (cm²)",
@@ -28,10 +31,6 @@ export const dimensionTableData = {
           },
         ],
         [
-          {
-            label: "공칭 H × B",
-            colSpan: 1,
-          },
           {
             label: "H × B",
             colSpan: 1,
@@ -46,14 +45,6 @@ export const dimensionTableData = {
           },
           {
             label: "r",
-            colSpan: 1,
-          },
-          {
-            label: "W",
-            colSpan: 1,
-          },
-          {
-            label: "A",
             colSpan: 1,
           },
           {
@@ -830,10 +821,12 @@ export const dimensionTableData = {
           {
             label: "단위중량 (kg/m)",
             colSpan: 1,
+            rowSpan: 2,
           },
           {
             label: "단면적 (cm²)",
             colSpan: 1,
+            rowSpan: 2,
           },
           {
             label: "단면계수",
@@ -851,14 +844,6 @@ export const dimensionTableData = {
           },
           {
             label: "t₂",
-            colSpan: 1,
-          },
-          {
-            label: "W",
-            colSpan: 1,
-          },
-          {
-            label: "A",
             colSpan: 1,
           },
           {
@@ -899,6 +884,7 @@ export const dimensionTableData = {
           {
             label: "규격",
             colSpan: 1,
+            rowSpan: 2,
           },
           {
             label: "사용범위 (mm)",
@@ -915,10 +901,6 @@ export const dimensionTableData = {
           },
         ],
         [
-          {
-            label: "규격",
-            colSpan: 1,
-          },
           {
             label: "최소",
             colSpan: 1,
@@ -995,15 +977,18 @@ export const dimensionTableData = {
         [
           {
             label: "규격",
-            colSpan: 2,
+            colSpan: 1,
+            rowSpan: 2,
           },
           {
             label: "최소길이 (mm)",
             colSpan: 1,
+            rowSpan: 2,
           },
           {
             label: "최대길이 (mm)",
             colSpan: 1,
+            rowSpan: 2,
           },
           {
             label: "체결 Hole/Bracket 간격",
@@ -1012,25 +997,10 @@ export const dimensionTableData = {
           {
             label: "중량 (kg)",
             colSpan: 1,
+            rowSpan: 2,
           },
         ],
         [
-          {
-            label: "규격",
-            colSpan: 1,
-          },
-          {
-            label: "체결 방식",
-            colSpan: 1,
-          },
-          {
-            label: "최소길이",
-            colSpan: 1,
-          },
-          {
-            label: "최대길이",
-            colSpan: 1,
-          },
           {
             label: "A",
             colSpan: 1,
@@ -1043,16 +1013,11 @@ export const dimensionTableData = {
             label: "C",
             colSpan: 1,
           },
-          {
-            label: "중량",
-            colSpan: 1,
-          },
         ],
       ],
       rows: [
         [
-          "20 TON (150L)",
-          "Slot Hole",
+          "20 TON (150L) / Slot Hole",
           "150",
           "250",
           "200",
@@ -1063,8 +1028,7 @@ export const dimensionTableData = {
           "9",
         ],
         [
-          "20 TON (250L)",
-          "Slot Hole",
+          "20 TON (250L) / Slot Hole",
           "250",
           "350",
           "200",
@@ -1075,8 +1039,7 @@ export const dimensionTableData = {
           "9",
         ],
         [
-          "20 TON (350L)",
-          "Slot Hole",
+          "20 TON (350L) / Slot Hole",
           "350",
           "550",
           "200",
@@ -1087,8 +1050,7 @@ export const dimensionTableData = {
           "12",
         ],
         [
-          "20 TON (410L)",
-          "Slot Hole",
+          "20 TON (410L) / Slot Hole",
           "410",
           "660",
           "200",
@@ -1098,18 +1060,18 @@ export const dimensionTableData = {
           },
           "14",
         ],
-        ["30 TON", "4 Hole", "370", "500", "220", "150", "-", "16"],
-        ["50 TON", "8 Hole", "370", "500", "300", "200", "140", "30"],
-        ["100 TON (170L)", "4 Hole", "170", "220", "300", "200", "-", "29"],
-        ["100 TON (170L)", "4 Hole", "170", "270", "220", "160", "-", "24"],
-        ["100 TON (250W)", "4 Hole", "410", "530", "250", "140", "-", "38"],
-        ["100 TON (4H)", "4 Hole", "410", "530", "300", "160", "-", "43"],
-        ["100 TON (8H)", "8 Hole", "410", "530", "300", "200", "140", "43"],
-        ["150 TON", "8 Hole", "420", "540", "300", "200", "140", "54"],
-        ["200 TON", "4 Hole", "470", "590", "300", "200", "-", "71"],
-        ["300 TON", "4 Hole", "370", "450", "300", "230", "-", "116"],
-        ["300 TON (틸팅)", "4 Hole", "413", "470", "300", "230", "-", "120"],
-        ["400 TON", "4 Hole", "370", "450", "400", "250", "-", "138"],
+        ["30 TON / 4 Hole", "370", "500", "220", "150", "-", "16"],
+        ["50 TON / 8 Hole", "370", "500", "300", "200", "140", "30"],
+        ["100 TON (170L) / 4 Hole", "170", "220", "300", "200", "-", "29"],
+        ["100 TON (170L) / 4 Hole", "170", "270", "220", "160", "-", "24"],
+        ["100 TON (250W) / 4 Hole", "410", "530", "250", "140", "-", "38"],
+        ["100 TON (4H) / 4 Hole", "410", "530", "300", "160", "-", "43"],
+        ["100 TON (8H) / 8 Hole", "410", "530", "300", "200", "140", "43"],
+        ["150 TON / 8 Hole", "420", "540", "300", "200", "140", "54"],
+        ["200 TON / 4 Hole", "470", "590", "300", "200", "-", "71"],
+        ["300 TON / 4 Hole", "370", "450", "300", "230", "-", "116"],
+        ["300 TON (틸팅) / 4 Hole", "413", "470", "300", "230", "-", "120"],
+        ["400 TON / 4 Hole", "370", "450", "400", "250", "-", "138"],
       ],
       source: "스크류잭 치수표.pdf",
     },
