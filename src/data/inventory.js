@@ -104,28 +104,30 @@ const accessoryCategories = [
     ],
   },
   {
-    slug: "small-parts",
-    title: "부속자재",
-    items: [
-      {
-        id: "steel-plate",
-        name: "부속자재",
-        image: end_plate,
-        images: [end_plate, splice_plate, stiffener, stiffenerAdditional],
-      },
-    ],
-  },
-  {
     slug: "steel-plate",
     title: "철판",
     items: [{ id: "inventory-steel-plate", name: "철판", image: steelPlate }],
   },
   {
+    slug: "deck-plate",
+    title: "복공판",
+    items: [{ id: "deck-plate", name: "복공판", image: deck_plate }],
+  },
+  {
+    slug: "hwata",
+    title: "지하철 화타",
+    items: [{ id: "hwata", name: "지하철 화타", image: hwata }],
+  },
+  {
     slug: "etc",
     title: "etc",
     items: [
-      { id: "deck-plate", name: "복공판", image: deck_plate },
-      { id: "hwata", name: "지하철 화타", image: hwata },
+      {
+        id: "steel-plate",
+        name: "부속자재",
+        image: stiffenerAdditional,
+        images: [stiffenerAdditional, end_plate, splice_plate, stiffener],
+      },
     ],
   },
 ];
@@ -141,7 +143,7 @@ export const inventoryGroups = [
   {
     slug: "accessories",
     title: "각종 부자재",
-    description: "잭 · 대좌 · 부속자재 · 철판 · etc",
+    description: "잭 · 대좌 · 철판 · 복공판 · 지하철 화타 · etc",
     image: baseImage1,
     filters: [
       {

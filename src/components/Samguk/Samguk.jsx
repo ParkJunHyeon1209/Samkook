@@ -329,6 +329,10 @@ const BusinessCopy = styled("div", { target: "business-copy" })`
     color: #d6dee5;
     font-size: 16px;
     line-height: 1.65;
+
+    & span {
+      white-space: nowrap;
+    }
   }
 
   @media (max-width: 680px) {
@@ -878,7 +882,7 @@ const businessItems = [
     title: "철강재 판매",
     eyebrow: "STEEL SALES",
     description:
-      "H-형강, 철근, 형강류 등 다양한 철강제품을 합리적인 가격으로 공급합니다.",
+      "H-형강, 형강류 등 다양한 철강제품을 합리적인 가격으로 공급합니다.",
     image:
       "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?fm=webp&fit=crop&w=1200&q=85",
   },
@@ -886,14 +890,18 @@ const businessItems = [
     title: "철강재 매입",
     eyebrow: "STEEL PURCHASE",
     description:
-      "사용하지 않는 H-형강, 철근, 형강류 등 다양한 철강제품을 신속하고 합리적인 가격으로 매입합니다.",
+      "H-형강, 형강류 등 다양한 철강제품을 신속하고 합리적인 가격으로 매입합니다.",
     image: steelPurchaseImage,
   },
   {
     title: "철강재 렌탈",
     eyebrow: "STEEL RENTAL",
-    description:
-      "필요한 기간만 효율적으로! 가설재, H-형강 등 다양한 철강 임대 서비스를 제공합니다.",
+    description: (
+      <>
+        필요한 기간만 효율적으로! <span>H-형강</span> 등 다양한 형강류 임대
+        서비스를 제공합니다.
+      </>
+    ),
     image: steelRentalImage,
   },
 ];
